@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oyuut-Run</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Segoe UI,sans-serif;
+background:#f4f6f9;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:#1f4e79;
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+header h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero-subtitle{
+max-width:700px;
+margin:auto;
+}
+
+nav{
+background:white;
+padding:15px;
+text-align:center;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a{
+text-decoration:none;
+color:#1f4e79;
+margin:0 15px;
+font-weight:bold;
+}
+
+section{
+max-width:1000px;
+margin:25px auto;
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.08);
+}
+
+h2{
+color:#1f4e79;
+margin-bottom:15px;
+border-bottom:2px solid #1f4e79;
+padding-bottom:10px;
+}
+
+.member{
+background:#eef3f9;
+padding:12px;
+margin:8px 0;
+border-radius:6px;
+}
+
+label{
+display:block;
+margin:12px 0;
+}
+
+input[type=text],
+input[type=tel],
+input[type=email],
+select,
+textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+background:#1f4e79;
+color:white;
+border:none;
+padding:14px 24px;
+border-radius:5px;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#143654;
+}
+
+.notice{
+background:#eef7ff;
+padding:15px;
+border-left:5px solid #1f4e79;
+margin-bottom:15px;
+}
+
+.success-box{
+margin-top:20px;
+padding:15px;
+background:#e8f5e9;
+border:1px solid #4caf50;
+border-radius:8px;
+}
+
+footer{
+background:#1f4e79;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Oyuut-Run</h1>
+<p><b>Office Assistant & Errand Service</b></p>
+
+<p class="hero-subtitle">
+Завгүй оффисын ажилтнуудын өдөр тутмын жижиг ажлыг найдвартай
+оюутнуудаар гүйцэтгүүлэх үйлчилгээ. Таны цагийг хэмнэж,
+оюутанд боломж олгоно.
+</p>
+</header>
+
+<nav>
+<a href="#">Нүүр</a>
+<a href="#">Бидний тухай</a>
+<a href="#">Үйлчилгээ</a>
+<a href="#">Захиалга</a>
+<a href="#">Холбоо барих</a>
+</nav>
+
+<section>
+<h2>Бидний тухай</h2>
+
+<p>
+Oyuut‑Run нь завгүй оффисын ажилтнуудын өдөр тутмын жижиг ажлуудыг
+шалгагдсан оюутнуудаар гүйцэтгүүлэх үйлчилгээ юм.
+Бид хэрэглэгчдийн цагийг хэмнэж, оюутнуудад нэмэлт орлого олох боломжийг бүрдүүлнэ.
+</p>
+
+<h2>Зорилго</h2>
+
+<p>
+Хэрэглэгчдийн өдөр тутмын жижиг ажлуудыг хурдан, найдвартай
+гүйцэтгэж цаг хугацааг нь хэмнэхийн зэрэгцээ оюутнуудыг
+уян хатан ажлын боломжтой холбоход оршино.
+</p>
+</section>
+
+<section>
+<h2>Багийн танилцуулга</h2>
+
+<div class="member">Э.Тэргэл</div>
+<div class="member">Х.Энххүслэн</div>
+<div class="member">О.Оюунбилэг</div>
+<div class="member">М.Үүрцайх</div>
+</section>
+
+<section>
+<h2>Яагаад Oyuut‑Run гэж?</h2>
+
+<ul>
+<li>✓ Найдвартай оюутан гүйцэтгэгчид</li>
+<li>✓ Цаг хугацаа хэмнэнэ</li>
+<li>✓ Захиалгын явцын мэдээлэл</li>
+<li>✓ Нөхөн төлбөрийн баталгааны систем</li>
+<li>✓ Төв бизнесийн бүсэд түргэн үйлчилгээ</li>
+</ul>
+</section>
+
+<section>
+<h2>Үйлчилгээ сонгох</h2>
+
+<label>
+<input type="checkbox">
+Дэлгүүрээс худалдан авалт хийх
+(барааны хэмжээ, жингээс шалтгаалан 10,000₮ хүртэл нэмэлт төлбөртэй)
+</label>
+
+<label>
+<input type="checkbox">
+Дараалалд зогсох
+</label>
+
+<label>
+<input type="checkbox">
+Бичиг баримт болон бусад эд зүйл хүргэх
+</label>
+
+<label>
+<input type="checkbox">
+Илгээмж авах, өгөх
+</label>
+
+<label>
+<input type="checkbox">
+Өдрийн хоол, кофе хүргэх
+</label>
+
+<label>
+<input type="checkbox">
+Бусад шаардлагатай хувийн ажил
+</label>
+
+<textarea rows="4" placeholder="Ажлын тайлбар"></textarea>
+</section>
+
+<section>
+
+<h2>Гүйцэтгэх хугацаа</h2>
+
+<label><input type="radio" name="time"> Яаралтай (30 минутын дотор)</label>
+<label><input type="radio" name="time"> Энгийн (30 минут - 2 цаг)</label>
+<label><input type="radio" name="time"> Өдөртөө</label>
+<label><input type="radio" name="time"> Урьдчилсан захиалга (1-3 хоногийн дараа)</label>
+
+</section>
+
+<section>
+
+<h2>Төлбөрийн мэдээлэл</h2>
+
+<p><b>Үндсэн үйлчилгээ:</b> 5,000₮ - 10,000₮</p>
+
+<p><b>Яаралтай үйлчилгээ:</b> нэмэлт 5,000₮ - 10,000₮</p>
+
+<p><b>Овор хэмжээ ихтэй бараа:</b> нэмэлт 5,000₮ - 10,000₮</p>
+
+<p>
+Эцсийн төлбөр нь үйлчилгээний төрөл, хугацаа,
+ажлын онцлогоос хамаарч тооцогдоно.
+</p>
+
+<h3>Төлбөрийн арга</h3>
+
+<label><input type="radio" name="payment"> QPay</label>
+<label><input type="radio" name="payment"> SocialPay</label>
+<label><input type="radio" name="payment"> Данс шилжүүлэг</label>
+<label><input type="radio" name="payment"> Бэлэн мөнгө</label>
+
+</section>
+
+<section>
+
+<h2>Захиалагчийн мэдээлэл</h2>
+
+<div class="notice">
+Таны оруулсан мэдээллийг зөвхөн үйлчилгээ үзүүлэх зорилгоор ашиглах бөгөөд
+гуравдагч этгээдэд задруулахгүй болно.
+</div>
+
+<label>
+Овог нэр
+<input type="text">
+</label>
+
+<label>
+Холбогдох утас
+<input type="tel">
+</label>
+
+<label>
+Имэйл
+<input type="email">
+</label>
+
+<label>
+Ажлын байр
+<select>
+<option>-- Сонгоно уу --</option>
+<option>Central Tower</option>
+<option>ICC Tower</option>
+<option>Shangri-La Tower</option>
+<option>Бусад</option>
+</select>
+</label>
+
+<label>
+Үйлчилгээ үзүүлэх хаяг
+<textarea rows="3"></textarea>
+</label>
+
+<label>
+Нэмэлт тайлбар
+<textarea rows="4"></textarea>
+</label>
+
+<br>
+
+<button onclick="generateOrder()">
+Захиалга баталгаажуулах
+</button>
+
+<div id="result"></div>
+
+</section>
+
+<footer>
+
+<h3>Oyuut‑Run</h3>
+
+<p>
+Оюутан ба мэргэжлийн орчныг холбосон ухаалаг үйлчилгээ
+</p>
+
+<p>📞 94210226</p>
+
+<p>© 2026 Oyuut‑Run. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+function generateOrder(){
+
+let order =
+"OR-" + Math.floor(Math.random()*100000);
+
+document.getElementById("result").innerHTML =
+
+'<div class="success-box">' +
+'<h3>✅ Захиалга амжилттай бүртгэгдлээ</h3>' +
+'<p><b>Захиалгын дугаар:</b> '+order+'</p>' +
+'<p>Манай оператор удахгүй тантай холбогдох болно.</p>' +
+'<p><b>Утас:</b> 94210226</p>' +
+'</div>';
+
+}
+
+</script>
+
+</body>
+</html>
